@@ -22,38 +22,24 @@ The participant adds a new habit which contains a brief title, reason, and date 
 
 
 _________________________________________________________________________
-
-
 
-Use Case Name: Habit 
-
-ID: 01.02.01
-
-Importance Level: Middle
-
-Primary Actor: Participant
-
-Use Case Type: Essential
-
-Stakeholders and Interests:
-Participant - a habit to have a plan for what days of the week it should regularly occur.
-
-Brief Description: This use case describes how one participant plan for this habit in each week.
-
-Trigger: One participant has a plan
-Type: External
-
-Preconditions: 
-
-Postconditions: 
-
-Relationships:
-	Association:	one participants
-	Include:
-	Extend:
-	Generalization:
-
-Normal Flow of Events:
+|Use Case Name|Habit| 
+|-------|-------|
+|ID|01.02.01|
+|Importance Level|Middle|
+|Primary Actor|Participant|
+|Use Case Type|Essential|
+|Stakeholders and Interests|Participant - a habit to have a plan for what days of the week it should regularly occur.|
+|Brief Description|This use case describes how one participant plan for this habit in each week.|
+|Trigger|One participant has a plan|
+|Type|External|
+|Preconditions|| 
+|Postconditions||
+|Relationships|Association:	one participants|
+||Include:|
+||Extend:|
+||Generalization:|
+#### Normal Flow of Events:
 The participant plan for what days of the week it should regularly occur.
 
 
@@ -62,37 +48,23 @@ The participant plan for what days of the week it should regularly occur.
 
 _________________________________________________________________________
 
-
-Use Case Name: Habit 
-
-ID: 01.03.01
-
-Importance Level: Middle
-
-Primary Actor: Participant
-
-Use Case Type: Essential
-
-Stakeholders and Interests:
-Participant - view a given habit and its details.
-
-Brief Description: This use case describes how a participant views a given habit event and all its available details.
-
- 
-Trigger: a participant wants to view the detail of the habit event
-Type: External
-
-Preconditions: there is an event
-
-Postconditions: 
-
-Relationships:
-	Association: participant
-	Include:
-	Extend:
-	Generalization:
-
-Normal Flow of Events:
+|Use Case Name|Habit| 
+|-------|-------|
+|ID|01.03.01|
+|Importance Level|Middle|
+|Primary Actor|Participant|
+|Use Case Type|Essential|
+|Stakeholders and Interests|Participant - view a given habit and its details.|
+|Brief Description|This use case describes how a participant views a given habit event and all its available details.|
+|Trigger|a participant wants to view the detail of the habit event|
+|Type|External|
+|Preconditions|there is an event|
+|Postconditions||
+|Relationships|Association: participant|
+||Include:|
+||Extend:|
+||Generalization:|
+#### Normal Flow of Events:
 The participant adds a habit event
 The participant clicks the habit event to view the habit event’s detail
 
@@ -102,37 +74,23 @@ The participant clicks the habit event to view the habit event’s detail
 
 _________________________________________________________________________
 
-
-Use Case Name: Habit 
-
-ID: 01.04.01
-
-Importance Level: Middle
-
-Primary Actor: Participant
-
-Use Case Type: Essential
-
-Stakeholders and Interests:
-Participant - edit the details of a habit event of the participant.
-
-Brief Description: This use case describes how a participant edits the details of a habit event of the participant.
-
- 
-Trigger: a participant wants to edit the details of the habit event
-Type: External
-
-Preconditions: 
-
-Postconditions: 
-
-Relationships:
-	Association:	participant
-	Include:
-	Extend:
-	Generalization:
-
-Normal Flow of Events:
+|Use Case Name|Habit| 
+|-------|-------|
+|ID|01.04.01|
+|Importance Level|Middle|
+|Primary Actor|Participant|
+|Use Case Type|Essential|
+|Stakeholders and Interests|Participant - edit the details of a habit event of the participant.|
+|Brief Description|This use case describes how a participant edits the details of a habit event of the participant.|
+|Trigger|a participant wants to edit the details of the habit event|
+|Type|External|
+|Preconditions:|| 
+|Postconditions:|| 
+|Relationships|Association:	participant|
+||Include:|
+||Extend:|
+||Generalization:|
+#### Normal Flow of Events:
 The participant adds a habit event.
 The participant clicks the habit event to edit the detail.
 
