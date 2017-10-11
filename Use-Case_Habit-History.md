@@ -6,7 +6,7 @@
 |Use Case Type|Detail, Essential|
 |Stakeholders and Interests|
 |Brief Description| This use case describes how a participant view his habit history as a list, sorted in reverse chronological order(most recent coming first).|
-|Trigger|
+|Trigger|Click to view|
 |Type|External|
 |Preconditions|
 |Postconditions|| 
@@ -28,7 +28,7 @@ ________________________________________________________________________________
 |Use Case Type|Detail, Essential|
 |Stakeholders and Interests|
 |Brief Description|This use case describes how a participant filter his habit history list to show only a particular type of habit.|
-|Trigger|
+|Trigger|Click to view|
 |Type|External|
 |Preconditions|
 |Postconditions|| 
@@ -39,7 +39,7 @@ ________________________________________________________________________________
 #### Normal Flow of Events:
 |User|System|
 |------|------|
-|Click Habit Type||
+|Click “Habit Type”||
 ||Create list view of all types of habit.|
 #### SubFlows(More options on target view):
 |User|System|
@@ -66,7 +66,7 @@ ________________________________________________________________________________
 #### Normal Flow of Events:
 |User|System|
 |------|------|
-|Click view my habit events||
+|Click view “View my habit events”||
 ||Create a editable text to get user input word |
 #### SubFlows(More options on target view):
 |User|System|
