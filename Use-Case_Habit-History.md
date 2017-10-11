@@ -26,9 +26,8 @@ ________________________________________________________________________________
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Detail, Essential|
-|Stakeholders and Interests|Sender participant -  wants to grant another participant permission to follow its habit details.|
-||Target participant - wants to receive the message and permission from the sender.|
-|Brief Description|This use case describes how one participant grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.|
+|Stakeholders and Interests|
+|Brief Description|This use case describes how a participant filter his habit history list to show only a particular type of habit.|
 |Trigger|
 |Type|External|
 |Preconditions|
