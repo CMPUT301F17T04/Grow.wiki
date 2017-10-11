@@ -23,6 +23,7 @@ The participant adds a new habit which contains a brief title, reason, and date 
 
 _________________________________________________________________________
 
+
 |Use Case Name|Habit| 
 |-------|-------|
 |ID|01.02.01|
@@ -47,6 +48,7 @@ The participant plan for what days of the week it should regularly occur.
 
 
 _________________________________________________________________________
+
 
 |Use Case Name|Habit| 
 |-------|-------|
