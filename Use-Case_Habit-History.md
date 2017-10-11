@@ -1,6 +1,6 @@
 |Use Case Name|View Habit History|
 |-----------|------------|
-|ID|05.01.01|
+|ID|04.01.01|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Detail, Essential|
@@ -17,13 +17,12 @@
 #### Normal Flow of Events:
 |User|System|
 |------|------|
-|View of the target participant||
 |Click “Click Habit Type”||
 ||Create list view of all habit history|
 ______________________________________________________________________________________
-|Use Case Name|Habit Sharing|
+|Use Case Name|Filter History by Type|
 |-----------|------------|
-|ID|05.02.01|
+|ID|04.02.01|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Detail, Essential|
