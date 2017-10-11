@@ -3,26 +3,19 @@
 |-----------|------------|
 |ID|05.01.01|
 |Importance Level|Middle|
-Primary Actor: Participant
-Use Case Type: Detail, Essential
-
-Stakeholders and Interests:
-Sender participant - wants to ask another participant to follow its habit details.
-Target participant - wants to receive the information from the sender.
-
-Brief Description: This use case describes how one participant ask another to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
-
-Trigger: One participant send request
-Type: External
-
-Preconditions: Both participants are registered.
-
-Postconditions: 
-
-Relationships:
-	Association:	Two participants
-	Include:
-	Extend:
-	Generalization:
-
+|Primary Actor|Participant|
+|Use Case Type|Detail, Essential|
+|Stakeholders and Interests|Sender participant - wants to ask another participant to follow its habit details.|
+||Target participant - wants to receive the information from the sender.|
+|Brief Description|This use case describes how one participant ask another to follow the statuses of all their habits, and follow for each of their habits, its most recent event.|
+|Trigger|One participant send request|
+|Type|External|
+|Preconditions|Both participants are registered|
+|Postconditions|| 
+|Relationships|Association:  Two participants|
+||Include:|
+||Extend:|
+||Generalization:|
 Normal Flow of Events:
+|a|a|
+
