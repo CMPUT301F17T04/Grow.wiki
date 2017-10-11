@@ -77,9 +77,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit Events
+
 ID: 02.03.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -112,9 +116,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit Events
+
 ID: 02.04.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -146,9 +154,13 @@ The participant clicks the habit event to view the habit event’s detail
 _________________________________________________________________________
 
 Use Case Name: Habit Events
+
 ID: 02.05.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -180,9 +192,13 @@ The participant clicks the habit event to edit the detail.
 _________________________________________________________________________
 
 Use Case Name: Habit Events
+
 ID: 02.06.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -213,9 +229,13 @@ a participant deletes a habit event of his.
 _________________________________________________________________________
 
 Use Case Name: Habit Events
+
 ID: 02.07.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
