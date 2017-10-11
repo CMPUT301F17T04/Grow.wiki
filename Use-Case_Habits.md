@@ -1,34 +1,20 @@
-1
-
-Use Case Name: Habit 
-
-ID: 01.01.01
-
-Importance Level: Middle
-
-Primary Actor: Participant
-
-Use Case Type: Essential
-
-Stakeholders and Interests:
-Participant - add a new type of habit, giving it a brief title, reason, and date to start.
-
-Brief Description: This use case describes how one participant add a new type of habit, giving it a brief title, reason, and date to start.
-
-Trigger: One participant has a new type of habit
-Type: External
-
-Preconditions: a participant has a new habit
-
-Postconditions: 
-
-Relationships:
-	Association:	one participants
-	Include:
-	Extend:
-	Generalization:
-
-Normal Flow of Events:
+|Use Case Name|Habit| 
+|-------|-------|
+|ID|01.01.01|
+|Importance Level|Middle|
+|Primary Actor|Participant|
+|Use Case Type|Essential|
+|Stakeholders and Interests|Participant - add a new type of habit, giving it a brief title, reason, and date to start.|
+|Brief Description|This use case describes how one participant add a new type of habit, giving it a brief title, reason, and date to start.|
+|Trigger|One participant has a new type of habit|
+|Type|External|
+|Preconditions|a participant has a new habit|
+|Postconditions|| 
+|Relationships|Association:	one participants|
+|Include:||
+|Extend:||
+|Generalization:||
+#### Normal Flow of Events:
 The participant adds a new habit which contains a brief title, reason, and date to start.
 
 
