@@ -1,1 +1,1 @@
-[Project presentation](doc/jpg2pdf.pdf "project presentation")
+[Story Board](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/jpg2pdf.pdf)
