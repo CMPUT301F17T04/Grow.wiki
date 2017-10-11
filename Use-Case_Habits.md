@@ -1,9 +1,13 @@
 1
 
 Use Case Name: Habit 
+
 ID: 01.01.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -36,9 +40,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit 
+
 ID: 01.02.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -70,9 +78,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit 
+
 ID: 01.03.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -106,9 +118,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit 
+
 ID: 01.04.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -140,9 +156,13 @@ The participant clicks the habit event to edit the detail.
 _________________________________________________________________________
 
 Use Case Name: Habit 
+
 ID: 01.05.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -174,9 +194,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit 
+
 ID: 01.06.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -209,9 +233,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit 
+
 ID: 01.07.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -242,9 +270,13 @@ The participant views what he needs to do today.
 _________________________________________________________________________
 
 Use Case Name: Habit 
+
 ID: 01.08.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
