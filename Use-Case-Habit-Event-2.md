@@ -37,7 +37,6 @@ _________________________________________________________________________
 |Generalization:||
 #### Normal Flow of Events:
 a participant deletes a habit event of his.
-
 _________________________________________________________________________
 
 |Use Case Name|Habit Events|
