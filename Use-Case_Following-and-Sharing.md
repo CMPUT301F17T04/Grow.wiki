@@ -84,7 +84,7 @@ ________________________________________________________________________________
 |Primary Actor|Participant|
 |Use Case Type|Detail, Essential|
 |Stakeholders and Interests||
-|Brief Description:This use case displays a list the habit statuses of the participants user is granted to follow, ordered by participant identifier then habit title.|
+|Brief Description|This use case displays a list the habit statuses of the participants user is granted to follow, ordered by participant identifier then habit title.|
 |Trigger|Click to view|
 |Type|External|
 |Preconditions|All participants are registered|
