@@ -1,6 +1,6 @@
-| US 07.01.01                     |
-|---------------------------------|
+# US 07.01.01
 |Use Case Name|Habit Following|
+|-----------|------------|
 |ID|05.01.01|
 |Importance Level|Middle|
 Primary Actor: Participant
