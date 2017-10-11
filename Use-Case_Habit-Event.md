@@ -1,9 +1,13 @@
 2
 
 Use Case Name: Habit Events
+
 ID: 02.01.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
@@ -35,9 +39,13 @@ _________________________________________________________________________
 
 
 Use Case Name: Habit Events
+
 ID: 02.02.01
+
 Importance Level: Middle
+
 Primary Actor: Participant
+
 Use Case Type: Essential
 
 Stakeholders and Interests:
