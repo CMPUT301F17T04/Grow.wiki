@@ -3,12 +3,11 @@
 |ID|03.01.01|
 |Importance Level|High|
 |Primary Actor|Participant|
-|Use Case Type|Detail, Essential|
 |Stakeholders and Interests||
 |Brief Description|This use case describes how a participant is uniquely identifiable, each participant is assigned a unique identifier.|
-|Trigger|Click to view|
+|Trigger|
 |Type|External|
-|Preconditions|
+|Preconditions|Successful register|
 |Postconditions|| 
 |Relationships|Association:|
 ||Include:|
@@ -18,4 +17,4 @@
 |User|System|
 |------|------|
 |Click “Personal detail”||
-||Display unique identifier|
+||Display unique identifier number|
