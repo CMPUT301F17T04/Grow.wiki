@@ -3,12 +3,11 @@
 |ID|04.01.01|
 |Importance Level|Middle|
 |Primary Actor|Participant|
-|Use Case Type|Detail, Essential|
 |Stakeholders and Interests|
 |Brief Description| This use case describes how a participant view his habit history as a list, sorted in reverse chronological order(most recent coming first).|
-|Trigger|Click to view|
+|Trigger|Click to view history|
 |Type|External|
-|Preconditions|
+|Preconditions|User has history|
 |Postconditions|| 
 |Relationships|Association:|
 ||Include:|
@@ -25,13 +24,12 @@ ________________________________________________________________________________
 |ID|04.02.01|
 |Importance Level|Middle|
 |Primary Actor|Participant|
-|Use Case Type|Detail, Essential|
 |Stakeholders and Interests|
 |Brief Description|This use case describes how a participant filter his habit history list to show only a particular type of habit.|
-|Trigger|Click to view|
+|Trigger|Click to filter type|
 |Type|External|
-|Preconditions|
-|Postconditions|| 
+|Preconditions|User has history type|
+|Postconditions||view of history|
 |Relationships|Association:|
 ||Include:|
 ||Extend:|
