@@ -1,14 +1,14 @@
-|Use Case Name|Permission List View|
+|Use Case Name|Profilo|
 |-----------|------------|
-|ID|05.03.01|
+|ID|03.01.01|
 |Importance Level|High|
 |Primary Actor|Participant|
 |Use Case Type|Detail, Essential|
 |Stakeholders and Interests||
-|Brief Description|This use case displays a list the habit statuses of the participants user is granted to follow, ordered by participant identifier then habit title.|
+|Brief Description|This use case describes how a participant is uniquely identifiable, each participant is assigned a unique identifier.|
 |Trigger|Click to view|
 |Type|External|
-|Preconditions|All participants are registered|
+|Preconditions|
 |Postconditions|| 
 |Relationships|Association:|
 ||Include:|
@@ -17,11 +17,5 @@
 #### Normal Flow of Events:
 |User|System|
 |------|------|
-|Click “Sharing List”||
-||Create list view of all granted participants|
-#### SubFlows(More options on target view):
-|User|System|
-|------|------|
-|For each participant in the list, long click on it||
-||Jump to detail view for particular participant|
-#### Alternate/Exceptional Flows:
+|Click “Personal detail”||
+||Display unique identifier|
