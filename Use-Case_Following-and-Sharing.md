@@ -17,5 +17,25 @@
 ||Extend:|
 ||Generalization:|
 #### Normal Flow of Events:
-|a|a|
-
+|User|System|
+|------|------|
+|View of the target participant||
+|Click “Send Following Request”||
+||Recieve Request|
+|Confirm request (Y/N)||
+||Change permission status (True/False)|
+||Send back result|
+||Change view of the target participant|
+|Receive result||
+#### SubFlows(More options on target view):
+|User|System|
+|------|------|
+|Click “Habits status”||
+||Display all habits|
+|Click “Most recent event”||
+||Display most recent event with details|
+#### Alternate/Exceptional Flows:
+|User|System|
+|------|------|
+|For each habit, click “Follow”||
+||Change display of follow status (successfully)|
