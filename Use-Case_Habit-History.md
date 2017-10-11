@@ -8,9 +8,9 @@
 |Brief Description| This use case describes how a participant view his habit history as a list, sorted in reverse chronological order(most recent coming first).|
 |Trigger|
 |Type|External|
-|Preconditions|Both participants are registered|
+|Preconditions|
 |Postconditions|| 
-|Relationships|Association:  Two participants|
+|Relationships|Association:|
 ||Include:|
 ||Extend:|
 ||Generalization:|
@@ -18,25 +18,8 @@
 |User|System|
 |------|------|
 |View of the target participant||
-|Click “Send Following Request”||
-||Recieve Request|
-|Confirm request (Y/N)||
-||Change permission status (True/False)|
-||Send back result|
-||Change view of the target participant|
-|Receive result||
-#### SubFlows(More options on target view):
-|User|System|
-|------|------|
-|Click “Habits status”||
-||Display all habits|
-|Click “Most recent event”||
-||Display most recent event with details|
-#### Alternate/Exceptional Flows:
-|User|System|
-|------|------|
-|For each habit, click “Follow”||
-||Change display of follow status (successfully)|
+|Click “Click Habit Type”||
+||Create list view of all habit history|
 ______________________________________________________________________________________
 |Use Case Name|Habit Sharing|
 |-----------|------------|
