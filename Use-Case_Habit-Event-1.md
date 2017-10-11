@@ -100,7 +100,7 @@ The participant clicks the habit event to edit the detail.
 
 _________________________________________________________________________
 |Use Case Name|Habit Events|
-|------|------|
+|-------|-------|
 |ID|02.06.01|
 
 Importance Level: Middle
