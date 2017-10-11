@@ -1,1 +1,1 @@
-[Story Board](doc/jpg2pdf.pdf "Story board")
+[Project presentation](doc/jpg2pdf.pdf "project presentation")
