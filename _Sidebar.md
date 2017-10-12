@@ -7,6 +7,7 @@
     - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/jpg2pdf.pdf)
   - [Use Cases](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case-Preview)
     - [Habits](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habits)
+    - [Habit Events](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-Event)
   - Tests
   - Release Plan
   - UML
