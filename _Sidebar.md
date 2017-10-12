@@ -5,7 +5,8 @@
 - Project
   - Mockups
     - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/jpg2pdf.pdf)
-  - User Stories
+  - Use Cases
+    - 
   - Tests
   - Release Plan
   - UML
