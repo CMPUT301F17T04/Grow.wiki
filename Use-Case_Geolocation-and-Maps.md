@@ -48,4 +48,40 @@ ____
 ||Display on map|
 |Select one location||
 ||Display habit event in a same location|
+#### SubFlow:
+|User|System|
+|------|------|
+|**More option on maps view**||
+|Select habit||
+||Present habit|
+___
+|Use Case Name|Show History Map|
+|ID|06.03.01|
+|Importance Level|Low|
+|Primary Actor|User|
+|Use Case Type|Essential|
+|Stakeholders and Interests|User – wants to see a map view of recent habit events from participants following|
+|Brief Description|This use case describes how user see recent habits of the following users|
+|Trigger|User click show on map button on the following page |
+|Preconditions|Have the habit list of following participant.|
+|Postconditions||
+|Relationships:|Association:	|
+||Include:|
+||Extend: The map view extends the habit list of following participant |
+||Generalization:|
+#### Normal Flow of Events:
+|User|System|
+|------|------|
+|View of habits of following users||
+|Initiate “following map”||
+||Get location|
+|Submit How recent (default 2 days)||
+||List friends on the map|
+#### SubFlow:
+|User|System|
+|------|------|
+|**More option on maps view**||
+|Change days||
+||Update the recent days value|
+||Display new datas on the map|
 ___
