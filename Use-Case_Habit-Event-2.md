@@ -58,4 +58,3 @@ a participant deletes a habit event of his.
 #### Normal Flow of Events:
 The System administrator controls each photographic image to be under 65536 bytes.
 _________________________________________________________________________
-
