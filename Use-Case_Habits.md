@@ -47,7 +47,6 @@ The participant plan for what days of the week it should regularly occur.
 
 _________________________________________________________________________
 
-
 |Use Case Name|Habit| 
 |-------|-------|
 |ID|01.03.01|
