@@ -10,6 +10,7 @@
     - [Habit Events](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-Event)
     - [Habit History](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-History)
     - [Following and Sharing](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Following-and-Sharing)
+    - [Geolocation and Maps](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Geolocation-and-Maps)
   - Tests
   - Release Plan
   - UML
