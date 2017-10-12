@@ -56,6 +56,7 @@ ____
 ||Present habit|
 ___
 |Use Case Name|Show History Map|
+|------|------|
 |ID|06.03.01|
 |Importance Level|Low|
 |Primary Actor|User|
@@ -85,3 +86,33 @@ ___
 ||Update the recent days value|
 ||Display new datas on the map|
 ___
+|Use Case Name|Show History Map|
+|ID|06.04.01|
+|Importance Level|Low|
+|Primary Actor|User|
+|Use Case Type|Essential|
+|Stakeholders and Interests|User – highlight habit events of user/other participant with 5km of current location|
+|Brief Description|This use case describes how user see highlight of habit events on map with 5km|
+|Trigger|User click High light button|
+|Preconditions|Have the location, and the list of habit events either for user or other participants|
+|Postconditions||
+|Relationships|Association:	|
+||Include:|
+||Extend: the map extends the habit list|
+||Generalization:|
+#### Normal Flow of Events:
+|User|System|
+|------|------|
+|Initiate “highlight” ||
+||Get location|
+|Select who to display, how recent (default 3 hours)||
+||Present friends in 5 km radian|
+#### SubFlow:
+|User|System|
+|------|------|
+|**More option on maps view 1**||
+|Zoom in and out||
+||Repeat with different range|
+|**More option on maps view 2**||
+|Change the time||
+||Update with events happened in a different time span|
