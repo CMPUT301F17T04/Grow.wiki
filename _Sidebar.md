@@ -1,0 +1,11 @@
+- Meetings
+  - October 4, 2017
+  - October 11, 2017
+  - October 18, 2017
+- Project
+  - Mockups
+    - StoryBoard
+  - User Stories
+  - Tests
+  - Release Plan
+  - UML
