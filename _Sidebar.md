@@ -14,5 +14,5 @@
     - [Profolio](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Profoilo)
     - [Offline Behavior](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Offline-Behavior)
   - Tests
-  - Release Plan
+  - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
   - UML
