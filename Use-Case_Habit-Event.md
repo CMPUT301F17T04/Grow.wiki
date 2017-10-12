@@ -118,9 +118,7 @@ _________________________________________________________________________
 |Generalization:||
 #### Normal Flow of Events:
 a participant deletes a habit event of his.
-
-_________________________________________________________________________
-
+___
 |Use Case Name|Habit Events|
 |-------|-------|
 |ID|02.07.01|
