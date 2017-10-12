@@ -108,15 +108,11 @@ _________________________________________________________________________
 ||Include:|
 ||Extend:|
 ||Generalization:|
-
 Normal Flow of Events:
 a participant deletes a habit event of his.
-
-
-
-
-_________________________________________________________________________
+________________________________________________________________________
 |Use Case Name|Habit|
+|------|------|
 |ID| 01.06.01|
 |Importance Level|Middle|
 |Primary Actor|Participant|
@@ -129,8 +125,8 @@ _________________________________________________________________________
 |Postconditions|| 
 |Relationships|Association:	participant|
 ||Include:|
-	||Extend:|
-	||Generalization:|
+||Extend:|
+||Generalization:|
 
 Normal Flow of Events:
 The participant adds a habit event
@@ -142,6 +138,7 @@ The participant clicks the habit title to be no more than 20 characters and habi
 
 _________________________________________________________________________
 |Use Case Name|Habit|
+|------|------|
 |ID|01.07.01|
 |Importance Level| Middle|
 |Primary Actor| Participant|
@@ -153,9 +150,9 @@ _________________________________________________________________________
 |Preconditions|there is an event|
 |Postconditions||
 |Relationships|Association:	participant|
-	||Include:|
-	||Extend:|
-	||Generalization:|
+||Include:|
+||Extend:|
+||Generalization:|
 
 Normal Flow of Events:
 The participant views what he needs to do today.
@@ -166,6 +163,7 @@ The participant views what he needs to do today.
 
 _________________________________________________________________________
 |Use Case Name|Habit|
+|------|------|
 |ID|01.08.01|
 |Importance Level| Middle|
 |Primary Actor|Participant|
@@ -176,11 +174,10 @@ _________________________________________________________________________
 |Type|External|
 |Preconditions| there is an event|
 |Postconditions||
-|Relationships
-	Association:	participant
-	Include:
-	Extend:
-	Generalization:
+|Relationships|Association:	participant|
+||Include:|
+||Extend:|
+||Generalization:|
 
 Normal Flow of Events:
 The participant participates the event
