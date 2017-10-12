@@ -11,7 +11,7 @@
     - [Habit History](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-History)
     - [Following and Sharing](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Following-and-Sharing)
     - [Geolocation and Maps](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Geolocation-and-Maps)
-    - [Profolio](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Profoilo)
+    - [Profolio](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Profilo)
     - [Offline Behavior](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Offline-Behavior)
   - Tests
   - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
