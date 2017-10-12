@@ -108,7 +108,8 @@ _________________________________________________________________________
 ||Include:|
 ||Extend:|
 ||Generalization:|
-Normal Flow of Events:
+
+#### Normal Flow of Events:
 a participant deletes a habit event of his.
 ________________________________________________________________________
 |Use Case Name|Habit|
@@ -128,7 +129,7 @@ ________________________________________________________________________
 ||Extend:|
 ||Generalization:|
 
-Normal Flow of Events:
+#### Normal Flow of Events:
 The participant adds a habit event
 The participant clicks the habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
@@ -154,7 +155,7 @@ _________________________________________________________________________
 ||Extend:|
 ||Generalization:|
 
-Normal Flow of Events:
+#### Normal Flow of Events:
 The participant views what he needs to do today.
 
 
@@ -179,10 +180,10 @@ _________________________________________________________________________
 ||Extend:|
 ||Generalization:|
 
-Normal Flow of Events:
-The participant participates the event
-compare the participant how closely he is following the plan.
-use a visual and statistical habit status indicator to show.
+#### Normal Flow of Events:
+- The participant participates the event
+- compare the participant how closely he is following the plan.
+- use a visual and statistical habit status indicator to show.
 
 
 
