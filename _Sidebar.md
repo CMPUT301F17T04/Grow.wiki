@@ -8,6 +8,7 @@
   - [Use Cases](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case-Preview)
     - [Habits](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habits)
     - [Habit Events](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-Event)
+    - [Habit History](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-History)
   - Tests
   - Release Plan
   - UML
