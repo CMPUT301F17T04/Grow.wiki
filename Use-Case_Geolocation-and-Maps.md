@@ -23,3 +23,29 @@
 ||Add location|
 |Save change||
 ||Present updated event|
+____
+|Use Case Name|Show History Map|
+|-----|-----|
+|ID|06.02.01|
+|Importance Level|Low|
+|Primary Actor|User|
+|Use Case Type|Essential|
+|Stakeholders and Interests|User – wants to see a map view of filtered events|
+|Brief Description|This use case describes how user see the habit events on the map with filtered result|
+|Trigger|User click show on map button|
+|Preconditions|Have the list of habits, with filter applied.|
+|Postconditions||
+|Relationships:|Association:	|
+||Include:|
+||Extend: The map view extends the habit list |
+||Generalization:|
+#### Normal Flow of Events:
+|User|System|
+|------|------|
+|View of a list filtered list||
+|Select “Show on map”||
+||Request coordinate|
+||Display on map|
+|Select one location||
+||Display habit event in a same location|
+___
