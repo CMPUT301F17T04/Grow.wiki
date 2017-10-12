@@ -4,7 +4,7 @@
   - October 18, 2017
 - Project
   - Mockups
-    - StoryBoard
+    - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/jpg2pdf.pdf)
   - User Stories
   - Tests
   - Release Plan
