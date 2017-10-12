@@ -68,7 +68,7 @@ The participant clicks the habit event to view the habit event’s detail
 
 _________________________________________________________________________
 
-|Use Case Name|Habit| 
+|Use Case Name|Habit| 
 |-------|-------|
 |ID|01.04.01|
 |Importance Level|Middle|
