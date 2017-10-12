@@ -92,7 +92,7 @@ The participant clicks the habit event to edit the detail.
 
 
 _________________________________________________________________________
-|Use Case Name|Habit|
+|Use Case Name|Habit|
 |------|------|
 |ID| 01.05.01|
 |Importance Level|Middle|
@@ -165,30 +165,18 @@ The participant views what he needs to do today.
 
 
 _________________________________________________________________________
-
-Use Case Name: Habit 
-
-ID: 01.08.01
-
-Importance Level: Middle
-
-Primary Actor: Participant
-
-Use Case Type: Essential
-
-Stakeholders and Interests:
-Participant - for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
-
-Brief Description: This use case describes how a participant closely following his plan, and use a visual and statistical habit status indicator.
- 
-Trigger: a participant did something
-Type: External
-
-Preconditions: there is an event
-
-Postconditions: 
-
-Relationships:
+|Use Case Name|Habit|
+|ID|01.08.01|
+|Importance Level| Middle|
+|Primary Actor|Participant|
+|Use Case Type|Essential|
+|Stakeholders and Interests|Participant - for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.|
+|Brief Description| This use case describes how a participant closely following his plan, and use a visual and statistical habit status indicator.|
+|Trigger|a participant did something|
+|Type|External|
+|Preconditions| there is an event|
+|Postconditions||
+|Relationships
 	Association:	participant
 	Include:
 	Extend:
