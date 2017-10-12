@@ -87,6 +87,7 @@ ___
 ||Display new datas on the map|
 ___
 |Use Case Name|Show History Map|
+|-----|-----|
 |ID|06.04.01|
 |Importance Level|Low|
 |Primary Actor|User|
