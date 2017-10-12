@@ -1,0 +1,1 @@
+![](https://lh6.googleusercontent.com/-DqHMF1PB-ItOak_A5LCwUc96eOnNDaz4rGtPfTU788iy6qkh706-Jl2i74MOZqWwiCSWUCQ_z24A0Q=w1920-h948-rw)
