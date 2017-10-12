@@ -41,15 +41,8 @@ _________________________________________________________________________
 #### Normal Flow of Events:
 The participant plan for what days of the week it should regularly occur.
 
-
-
-
-
 _________________________________________________________________________
-|use case|~|
-|____|____|
-
-|Use Case Name|Habit| 
+|Use Case Name|Habit| 
 |-------|-------|
 |ID|01.03.01|
 |Importance Level|Middle|
