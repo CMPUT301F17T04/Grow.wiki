@@ -3,7 +3,7 @@
   - October 11, 2017
   - October 18, 2017
 - Project
-  - Mockups
+  - [Mockups](https://github.com/CMPUT301F17T04/Grow/wiki/Mockup)
     - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/jpg2pdf.pdf)
   - [Use Cases](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case-Preview)
     - [Habits](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habits)
