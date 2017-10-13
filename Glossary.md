@@ -27,3 +27,9 @@ The action that an user remove a friend from his friendlist.
 
 ##Comments
 Textual description in a habit event. Comments can be added or edited by the owner of this event.
+
+##Delete(from habit)
+The action that the owner removes location from the habit.
+
+##Add(to habit)
+The action that owner adds current location to a habit.
