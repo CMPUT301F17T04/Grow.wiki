@@ -1,8 +1,8 @@
-##DVD Collector
-The name of our Android application. The application's domain is for those ones who in possess of a collection of DVDs and need to exchange their DVDs with other people. This application will help them find other people who also have the same needs. This application will help them to make more friends and save money via exchanging DVDs instead of buying them.
+##Grow
+The name of our Android application. The application's domain is for those ones who likes sharing personal habits and wants to take part in different habit events and make friends with people depending on different habits. This app will helps them to meet people with same habits and become friends with each other.
 
 ##User
-A user is any one person using DVD Collector APP. Each User would have his own Profile which is consisting of a specific username. A user should also have his contact information and the city he lives in in his Profile.
+A user is any one person using Grow APP. Each User would have his own Profile which is consisting of a specific username. A user should also have his contact information and the city he lives in in his Profile and his personal habits.
 
 ##Profile
 A profile is a visual display of personal data associated with a specific user. It contains user's contact information and living city. And it can be reviewed by all other users.
