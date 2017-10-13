@@ -7,8 +7,8 @@
 |Brief Description| This use case describes how a participant view his habit history as a list, sorted in reverse chronological order(most recent coming first).|
 |Trigger|Click to view history|
 |Type|External|
-|Preconditions|User has history|
-|Postconditions|| 
+|Preconditions|User has a history|
+|Postconditions|the participant wants to add his favourate habit| 
 |Relationships|Association:|
 ||Include:|
 ||Extend:|
@@ -56,7 +56,7 @@ ________________________________________________________________________________
 |Trigger|Click to view|
 |Type|External|
 |Preconditions|Participant is registered|
-|Postconditions|| 
+|Postconditions|Participant finds the one he wanted| 
 |Relationships|Association:|
 ||Include:|
 ||Extend:|
