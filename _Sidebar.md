@@ -16,3 +16,5 @@
   - Tests
   - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
   - UML
+  - Lisence
+  - Glossary
