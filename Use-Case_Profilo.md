@@ -7,8 +7,8 @@
 |Brief Description|This use case describes how a participant is uniquely identifiable, each participant is assigned a unique identifier.|
 |Trigger|
 |Type|External|
-|Preconditions|Successful register|
-|Postconditions|| 
+|Preconditions|there is a participant wants to register|
+|Postconditions|Successful register| 
 |Relationships|Association:|
 ||Include:|
 ||Extend:|
