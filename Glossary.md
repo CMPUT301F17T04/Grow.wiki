@@ -10,12 +10,6 @@ A profile is a visual display of personal data associated with a specific user. 
 ##Username
 A textual name that each user should have. This name should be distinct from others.
 
-##Owner
-An owner is those users who receiving trade-requests. An owner can be any user who has at least a friend and a DVD in his inventory. An owner could accept or decline a trade proposed by a borrower. Also he could propose a counter-trade if he is not satisfied with the trade.
-
-##Borrower
-A borrower is those users who proposing and sending trade-requests. An borrower can be any user who has at least a friend.
-
 ##Inventory
 Inventory is a collection of DVD(s) which the owner or borrower possesses.
 
@@ -38,7 +32,7 @@ The appearance and a feature that distinguishes or identifies different DVD(s).
 A categories is a specifically defined division in a system of classification of DVD(s). Every user has 10 fixed categories so that they can distribute DVDs into different categories. Each DVD must have a corresponding category. The 10 Categories, for example, are "Action","Adventure","Animation","Fantasy","Documentary","Sci-Fi","Family","Music","Horror","Romantic".
 
 ##Comments
-Textual description in a DVD's information page if this DVD is sharable. Comments can be added or edited by the owner of this DVD and is used for promotion.
+Textual description in a habit event. Comments can be added or edited by the owner of this event.
 
 ##Browse
 The action that user checks his inventory DVDs by clicking into each of the ten categories.
@@ -90,8 +84,3 @@ https://en.wikipedia.org/wiki/Cache_(computing)
 
 ##Attach
 The action that owners upload photographs for items in their inventories.
-
-#Competitive products
-These two are DVD exchanging websites
-http://www.cdexchange-sa.com/index.htm
-http://www.swapadvd.com/index.php
