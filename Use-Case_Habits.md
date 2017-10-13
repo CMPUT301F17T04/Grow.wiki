@@ -9,7 +9,7 @@
 |Trigger|One participant has a new type of habit|
 |Type|External|
 |Preconditions|a participant has a new habit|
-|Postconditions|| 
+|Postconditions|a participant has added the new habit| 
 |Relationships|Association:	one participants|
 |Include:||
 |Extend:||
@@ -32,8 +32,8 @@ _________________________________________________________________________
 |Brief Description|This use case describes how one participant plan for this habit in each week.|
 |Trigger|One participant has a plan|
 |Type|External|
-|Preconditions|| 
-|Postconditions||
+|Preconditions|The participant has a habit and want to work on it regularly| 
+|Postconditions|The participant failed to meet the schedual|
 |Relationships|Association:	one participants|
 ||Include:|
 ||Extend:|
@@ -53,7 +53,7 @@ _________________________________________________________________________
 |Trigger|a participant wants to view the detail of the habit event|
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions||
+|Postconditions|the participant could view the details of one habit|
 |Relationships|Association: participant|
 ||Include:|
 ||Extend:|
@@ -75,11 +75,11 @@ _________________________________________________________________________
 |Primary Actor|Participant|
 |Use Case Type|Essential|
 |Stakeholders and Interests|Participant - edit the details of a habit event of the participant.|
-|Brief Description|This use case describes how a participant edits the details of a habit event of the participant.|
+|Brief Description|This use case describes how a participant edits the details of the participant's habit event.|
 |Trigger|a participant wants to edit the details of the habit event|
 |Type|External|
-|Preconditions:|| 
-|Postconditions:|| 
+|Preconditions:|the participant has a habit event| 
+|Postconditions:|the participant views the detail of the participant| 
 |Relationships|Association:	participant|
 ||Include:|
 ||Extend:|
@@ -103,7 +103,7 @@ _________________________________________________________________________
 |Trigger| a participant wants to delete a habit event|
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions||
+|Postconditions|the participant does not have any habit event|
 |Relationships:|Association:	participant|
 ||Include:|
 ||Extend:|
@@ -123,7 +123,7 @@ ________________________________________________________________________
 |Trigger|a habit has a reason|
 |Type| External|
 |Preconditions| there is an event|
-|Postconditions|| 
+|Postconditions|the habit title is more than 20 characters| 
 |Relationships|Association:	participant|
 ||Include:|
 ||Extend:|
@@ -149,7 +149,7 @@ _________________________________________________________________________
 |Trigger|a participant needs to do today.|
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions||
+|Postconditions|the participant went to the event|
 |Relationships|Association:	participant|
 ||Include:|
 ||Extend:|
@@ -174,7 +174,7 @@ _________________________________________________________________________
 |Trigger|a participant did something|
 |Type|External|
 |Preconditions| there is an event|
-|Postconditions||
+|Postconditions|the participant did not following the plan|
 |Relationships|Association:	participant|
 ||Include:|
 ||Extend:|
