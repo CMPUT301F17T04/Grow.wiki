@@ -15,6 +15,8 @@
     - [Offline Behavior](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Offline-Behavior)
   - Tests
   - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
+  - [Copyright](https://github.com/CMPUT301F17T04/Grow/wiki/Copyright)
+
   - UML
   - [Lisence](https://github.com/CMPUT301F17T04/Grow/wiki/Lisence)
   - [Glossary](https://github.com/CMPUT301F17T04/Grow/wiki/Glossary)
