@@ -16,5 +16,6 @@
   - Tests
   - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
   - UML
-  - [Lisence](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Lisence)
-  - [Glossary](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Glossary)
+  - [Lisence](https://github.com/CMPUT301F17T04/Grow/wiki/Lisence)
+  - [Glossary](https://github.com/CMPUT301F17T04/Grow/wiki/Glossary)
+  - [Reference](https://github.com/CMPUT301F17T04/Grow/wiki/Reference)
