@@ -1,6 +1,8 @@
-#### Grow
-The name of our Android application. The application's domain is for those ones who likes sharing personal habits and wants to take part in different habit events and make friends with people depending on different habits. This app will helps them to meet people with same habits and become friends with each other.
+## Grow
 
+The name of our Android application. The application's domain is for those ones who likes sharing personal habits and wants to take part in different habit events and make friends with people depending on different habits. This app will help them to meet people with same habits and become friends with each other.
+
+---
 #### User
 A user is any one person using Grow APP. Each User would have his own Profile which is consisting of a specific username. A user should also have his contact information and the city he lives in in his Profile and his personal habits.
 
