@@ -13,6 +13,12 @@ A textual name that each user should have. This name should be distinct from oth
 ##History
 History is a collection of user's history habits and events.
 
+##Friend
+A Friend is another user who can be added to a friend list by a user. Friendship is bi-directional, so that if user A added user B as his friend then user B will also have user A as his friend.
+
+##Friend list
+Friend list is a collection of friends of a user.
+
 ##Following(friend)
 The action that an user follow a new friend to his friendlist.
 
@@ -35,21 +41,13 @@ The action that owner joins a new DVD(s) to the inventory.
 The appearance and a feature that distinguishes or identifies different DVD(s).
 
 ##Category
-A categories is a specifically defined division in a system of classification of DVD(s). Every user has 10 fixed categories so that they can distribute DVDs into different categories. Each DVD must have a corresponding category. The 10 Categories, for example, are "Action","Adventure","Animation","Fantasy","Documentary","Sci-Fi","Family","Music","Horror","Romantic".
-
-
+A categories is a specifically defined division in a system of classification of habit events. Every user has different categories so that they can distribute habit events into different categories. Each habit event must have a corresponding category.
 
 ##Browse
 The action that user checks his inventory DVDs by clicking into each of the ten categories.
 
 ##Search
 The action that user searches in his inventory for a specific DVD by entering the name of it.
-
-##Friend
-A Friend is another user who can be added to a friend list by a user. Friendship is bi-directional, so that if user A added user B as his friend then user B will also have user A as his friend.
-
-##Friend list
-Friend list is a collection of friends of a user.
 
 ##Track
 The action that an owner find his friend by entering its username. Once completed, the friend's profile will be shown to the owner.
