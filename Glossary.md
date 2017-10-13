@@ -19,6 +19,9 @@ The action that an user follow a new friend to his friendlist.
 ##Remove(Friend)
 The action that an user remove a friend from his friendlist.
 
+##Comments
+Textual description in a habit event. Comments can be added or edited by the owner of this event.
+
 ##Edit(DVD)
 The action that owner edits his DVDs' information in the inventory.
 
@@ -34,8 +37,7 @@ The appearance and a feature that distinguishes or identifies different DVD(s).
 ##Category
 A categories is a specifically defined division in a system of classification of DVD(s). Every user has 10 fixed categories so that they can distribute DVDs into different categories. Each DVD must have a corresponding category. The 10 Categories, for example, are "Action","Adventure","Animation","Fantasy","Documentary","Sci-Fi","Family","Music","Horror","Romantic".
 
-##Comments
-Textual description in a habit event. Comments can be added or edited by the owner of this event.
+
 
 ##Browse
 The action that user checks his inventory DVDs by clicking into each of the ten categories.
