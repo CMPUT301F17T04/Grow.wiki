@@ -56,7 +56,7 @@ The action that an owner find his friend by entering its username. Once complete
 A notification will be sent to an owner if a borrower offers a trade. And after the trade is done, both owner and borrower will recive an email containing all trade and item informations related to the trade as well as owner comments for how to continue on the trade.
 
 ##Accept
-Owners can accept the trade with the borrower if they are satisfied with the DVD(s) borrowers offered.
+Users can accept the trade with the borrower if they are satisfied with the DVD(s) borrowers offered.
 
 ##Decline
 Owners can refuse to take the trade offered by the borrower if they are not interested in the DVD(s) borrower offered. And they will be asked whether to send a conter trade to the borrower.
