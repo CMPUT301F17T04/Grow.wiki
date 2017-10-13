@@ -10,11 +10,8 @@ A profile is a visual display of personal data associated with a specific user. 
 ##Username
 A textual name that each user should have. This name should be distinct from others.
 
-##Inventory
-Inventory is a collection of DVD(s) which the owner or borrower possesses.
-
-##Sharable
-Property of a DVD. It defines if this DVD is visible in Owner's inventory when a Borrower is looking into this owner's inventory. This has two status: YES or NO. Owner of this DVD can set its sharable value.
+##History
+History is a collection of user's history habits and events.
 
 ##Edit(DVD)
 The action that owner edits his DVDs' information in the inventory.
@@ -49,14 +46,11 @@ Friend list is a collection of friends of a user.
 ##Track
 The action that an owner find his friend by entering its username. Once completed, the friend's profile will be shown to the owner.
 
-##Add(friend)
-The action that owner joins a new friend to his friendlist.
+##Following(friend)
+The action that an user follow a new friend to his friendlist.
 
 ##Remove(Friend)
-The action that an owner remove a friend from his friendlist.
-
-##Trade
-Trade is an action of exchanging DVD(s) between two users. This will involve both a borrower and a owner.
+The action that an user remove a friend from his friendlist.
 
 ##Notification
 A notification will be sent to an owner if a borrower offers a trade. And after the trade is done, both owner and borrower will recive an email containing all trade and item informations related to the trade as well as owner comments for how to continue on the trade.
