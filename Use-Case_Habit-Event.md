@@ -28,7 +28,7 @@ _________________________________________________________________________
 |Trigger|a habit has a optional comment|
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions|| 
+|Postconditions|the comment is more than 20 characters| 
 |Relationships|	Association:	a habit event|
 |Include:|
 |Extend:|
@@ -49,7 +49,7 @@ _________________________________________________________________________
 |Trigger|a habit has a optional photograph| 
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions|| 
+|Postconditions|there is a photograph to the even| 
 |Relationships|Association:	a habit event|
 |Include:||
 |Extend:||
@@ -69,7 +69,7 @@ _________________________________________________________________
 |Trigger|a participant wants to view the detail of the habit event|
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions||
+|Postconditions|view all the details of one event|
 |Relationships|	Association: participant|
 |Include:||
 |Extend:||
@@ -89,8 +89,8 @@ _________________________________________________________________________
 |Brief Description|This use case describes how a participant edits the details of a habit event of the participant.|
 |Trigger|a participant wants to edit the details of the habit event|
 |Type|External|
-|Preconditions:|| 
-|Postconditions:|| 
+|Preconditions:|there is a habit can be edited| 
+|Postconditions:|the participant deletes all the details of one event| 
 |Relationships:|Association:	participant|
 |Include:||
 |Extend:||
@@ -111,7 +111,7 @@ _________________________________________________________________________
 |Trigger|a participant wants to delete a habit event|
 |Type|External|
 |Preconditions|there is an event|
-|Postconditions||
+|Postconditions|there is no more habit event of the participant|
 |Relationships|	Association:	participant|
 |Include:||
 |Extend:||
@@ -130,7 +130,7 @@ ___
 |Trigger|a habit has a photographic image which under 65536 bytes.|
 |Type|External|
 |Preconditions|there is a photographic image|
-|Postconditions|| 
+|Postconditions|the photographic image update successfully| 
 |Relationships|	Association: System administrator|
 |Include:||
 |Extend:||
