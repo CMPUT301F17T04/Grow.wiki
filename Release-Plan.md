@@ -1,13 +1,13 @@
 Features:
 **Must do**
-- Habits:
+- Habits (Main functionalities due Nov.4):
   - Add
   - Delete
   - Edit
   - View (all)
   - View (to-do today)
   - View statistical habits status
-- Habit Event:
+- Habit Event (Main functionalities due Nov.4):
   - Add
   - Delete
   - Edit
@@ -15,18 +15,21 @@ Features:
   - View (all)
   - Add photograph
   - Geographical location
-- Profile:
+- Profile (Due Nov.4):
   - Unique identifiable
-- Following & sharing
+- Following & sharing (Main functionalities due Nov.4):
   - Allow or deny following
   - Ask for following
   - Geolocation Map
   - Able to see my recent habit events
   - See the map of the recent habit events for participants following 
   - Only see events happened within 5km of my current location
-- Offline Behavior:
+- Offline Behavior (Main functionalities due Nov.4):
   - add , edit, or delete a habit even while offline
   - Synchronize once get online
+
+### Half-Way Testing start Nov.8
+### Fully Testing start Nov.18
 
 **Backlog:**
 - Habit event:
