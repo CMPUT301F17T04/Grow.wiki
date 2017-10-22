@@ -1,6 +1,6 @@
 |Use Case Name|Habit Events|
 |-------|-------|
-|ID|02.01.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
@@ -19,7 +19,7 @@ The participant adds a habit event to my habit history.
 _________________________________________________________________________
 |Use Case Name|Habit Events|
 |-------|-------|
-|ID|02.02.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
@@ -40,7 +40,7 @@ The participant clicks the habit event to add an optional comment of no more tha
 _________________________________________________________________________
 |Use Case Name|Habit Events|
 |------|------|
-|ID|02.03.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
@@ -60,7 +60,7 @@ The participant clicks the habit event to add an optional photograph to record w
 _________________________________________________________________
 |Use Case Name|Habit Events|
 |-------|-------|
-|ID|02.04.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
@@ -81,7 +81,7 @@ _________________________________________________________________________
 
 |Use Case Name|Habit Events|
 |------|------|
-|ID|02.05.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
@@ -102,7 +102,7 @@ The participant clicks the habit event to edit the detail.
 _________________________________________________________________________
 |Use Case Name|Habit Events|
 |-------|-------|
-|ID|02.06.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
@@ -121,7 +121,7 @@ a participant deletes a habit event of his.
 ___
 |Use Case Name|Habit Events|
 |-------|-------|
-|ID|02.07.01|
+|ID|123456|
 |Importance Level|Middle|
 |Primary Actor|Participant|
 |Use Case Type|Essential|
