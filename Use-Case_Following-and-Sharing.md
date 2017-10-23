@@ -10,7 +10,7 @@
 |Trigger|One participant send request|
 |Type|External|
 |Preconditions|Both participants are registered|
-|Postconditions|| 
+|Postconditions|Both participants are successfully followed each other| 
 |Relationships|Association:  Two participants|
 ||Include:|
 ||Extend:|
@@ -51,7 +51,7 @@ ________________________________________________________________________________
 |Trigger|One participant grant another|
 |Type|External|
 |Preconditions|Both participants are registered|
-|Postconditions|| 
+|Postconditions|Both participants are successfully followed each other| 
 |Relationships|Association:  Two participants|
 ||Include:|
 ||Extend:|
@@ -84,11 +84,11 @@ ________________________________________________________________________________
 |Primary Actor|Participant|
 |Use Case Type|Detail, Essential|
 |Stakeholders and Interests||
-|Brief Description|This use case displays a list the habit statuses of the participants user is granted to follow, ordered by participant identifier then habit title.|
+|Brief Description|This use case displays a the habit statuses' list of the participants user is granted to follow, ordered by participant identifier then habit title.|
 |Trigger|Click to view|
 |Type|External|
 |Preconditions|All participants are registered|
-|Postconditions|| 
+|Postconditions|All participants can see the displayed list| 
 |Relationships|Association:|
 ||Include:|
 ||Extend:|
