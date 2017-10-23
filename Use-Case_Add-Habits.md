@@ -52,7 +52,7 @@ _________________________________________________________________________
 |Brief Description|This use case describes how a participant views a given habit event and all its available details.|
 |Trigger|a participant wants to view the detail of the habit event|
 |Type|External|
-|Preconditions|there is an event|
+|Preconditions|the participant should be logged in, there is an event|
 |Postconditions|the participant could view the details of one habit|
 |Relationships|Association: participant|
 ||Include:|
@@ -78,7 +78,7 @@ _________________________________________________________________________
 |Brief Description|This use case describes how a participant edits the details of the participant's habit event.|
 |Trigger|a participant wants to edit the details of the habit event|
 |Type|External|
-|Preconditions:|the participant has a habit event| 
+|Preconditions:|the participant should be logged in and choose a habit to edit| 
 |Postconditions:|the participant views the detail of the participant| 
 |Relationships|Association:	participant|
 ||Include:|
@@ -102,8 +102,8 @@ _________________________________________________________________________
 |Brief Description| This use case describes how a participant delete a habit event of his.|
 |Trigger| a participant wants to delete a habit event|
 |Type|External|
-|Preconditions|there is an event|
-|Postconditions|the participant does not have any habit event|
+|Preconditions|the participant should be logged in and choose a habit event to delete.|
+|Postconditions|the participant does not have any habit event after the deletion|
 |Relationships:|Association:	participant|
 ||Include:|
 ||Extend:|
@@ -122,7 +122,7 @@ ________________________________________________________________________
 |Brief Description|This use case describes how a participant adds a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.|
 |Trigger|a habit has a reason|
 |Type| External|
-|Preconditions| there is an event|
+|Preconditions| the participant should be logged in, and choose a habit event to edit|
 |Postconditions|the habit title is more than 20 characters| 
 |Relationships|Association:	participant|
 ||Include:|
@@ -173,7 +173,7 @@ _________________________________________________________________________
 |Brief Description| This use case describes how a participant closely following his plan, and use a visual and statistical habit status indicator.|
 |Trigger|a participant did something|
 |Type|External|
-|Preconditions| there is an event|
+|Preconditions| the participant should be logged in. |
 |Postconditions|the participant did not following the plan|
 |Relationships|Association:	participant|
 ||Include:|
