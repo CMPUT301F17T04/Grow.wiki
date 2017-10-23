@@ -1,4 +1,4 @@
-|Use Case Name|Add Habit| 
+|Use Case Name|Add a Habit| 
 |-------|-------|
 |ID|01.01.01|
 |Importance Level|Middle|
@@ -22,7 +22,7 @@ The participant adds a new habit which contains a brief title, reason, and date 
 _________________________________________________________________________
 
 
-|Use Case Name|Add Habit| 
+|Use Case Name|Add a Habit| 
 |-------|-------|
 |ID|01.02.01|
 |Importance Level|Middle|
@@ -42,7 +42,7 @@ _________________________________________________________________________
 The participant plan for what days of the week it should regularly occur.
 
 _________________________________________________________________________
-|Use Case Name|Add Habit| 
+|Use Case Name|Add a Habit| 
 |-------|-------|
 |ID|01.03.01|
 |Importance Level|Middle|
@@ -68,7 +68,7 @@ The participant clicks the habit event to view the habit event’s detail
 
 _________________________________________________________________________
 
-|Use Case Name|Add Habit| 
+|Use Case Name|Add a Habit| 
 |-------|-------|
 |ID|01.04.01|
 |Importance Level|Middle|
@@ -92,7 +92,7 @@ The participant clicks the habit event to edit the detail.
 
 
 _________________________________________________________________________
-|Use Case Name|Add Habit|
+|Use Case Name|Add a Habit|
 |------|------|
 |ID| 01.05.01|
 |Importance Level|Middle|
@@ -112,7 +112,7 @@ _________________________________________________________________________
 #### Normal Flow of Events:
 a participant deletes a habit event of his.
 ________________________________________________________________________
-|Use Case Name|Add Habit|
+|Use Case Name|Add a Habit|
 |------|------|
 |ID| 01.06.01|
 |Importance Level|Middle|
@@ -138,7 +138,7 @@ The participant clicks the habit title to be no more than 20 characters and habi
 
 
 _________________________________________________________________________
-|Use Case Name|Add Habit|
+|Use Case Name|Add a Habit|
 |------|------|
 |ID|01.07.01|
 |Importance Level| Middle|
@@ -163,7 +163,7 @@ The participant views what he needs to do today.
 
 
 _________________________________________________________________________
-|Use Case Name|Add Habit|
+|Use Case Name|Add a Habit|
 |------|------|
 |ID|01.08.01|
 |Importance Level| Middle|
