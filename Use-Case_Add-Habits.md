@@ -8,8 +8,8 @@
 |Brief Description|This use case describes how one participant add a new type of habit, giving it a brief title, reason, and date to start.|
 |Trigger|One participant has a new type of habit|
 |Type|External|
-|Preconditions|a participant has a new habit|
-|Postconditions|a participant has added the new habit| 
+|Preconditions|a participant should be logged in, and the participant should have a new habit|
+|Postconditions|a new habit has been added| 
 |Relationships|Association:	one participants|
 |Include:||
 |Extend:||
@@ -32,7 +32,7 @@ _________________________________________________________________________
 |Brief Description|This use case describes how one participant plan for this habit in each week.|
 |Trigger|One participant has a plan|
 |Type|External|
-|Preconditions|The participant has a habit and want to work on it regularly| 
+|Preconditions|The participant should be logged in and choose a habit| 
 |Postconditions|The participant failed to meet the schedual|
 |Relationships|Association:	one participants|
 ||Include:|
