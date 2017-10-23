@@ -35,9 +35,9 @@ _________________________________________________________________________
 |Preconditions|The participant should be logged in and choose a habit| 
 |Postconditions|The participant failed to meet the schedual|
 |Relationships|Association:	one participants|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 #### Normal Flow of Events:
 The participant plan for what days of the week it should regularly occur.
 
@@ -55,9 +55,9 @@ _________________________________________________________________________
 |Preconditions|the participant should be logged in, there is an event|
 |Postconditions|the participant could view the details of one habit|
 |Relationships|Association: participant|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 #### Normal Flow of Events:
 The participant adds a habit event
 The participant clicks the habit event to view the habit event’s detail
@@ -81,9 +81,9 @@ _________________________________________________________________________
 |Preconditions:|the participant should be logged in and choose a habit to edit| 
 |Postconditions:|the participant views the detail of the participant| 
 |Relationships|Association:	participant|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 #### Normal Flow of Events:
 The participant adds a habit event.
 The participant clicks the habit event to edit the detail.
@@ -105,9 +105,9 @@ _________________________________________________________________________
 |Preconditions|the participant should be logged in and choose a habit event to delete.|
 |Postconditions|the participant does not have any habit event after the deletion|
 |Relationships:|Association:	participant|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 
 #### Normal Flow of Events:
 a participant deletes a habit event of his.
@@ -125,9 +125,9 @@ ________________________________________________________________________
 |Preconditions| the participant should be logged in, and choose a habit event to edit|
 |Postconditions|the habit title is more than 20 characters| 
 |Relationships|Association:	participant|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 
 #### Normal Flow of Events:
 The participant adds a habit event
@@ -151,9 +151,9 @@ _________________________________________________________________________
 |Preconditions|there is an event|
 |Postconditions|the participant went to the event|
 |Relationships|Association:	participant|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 
 #### Normal Flow of Events:
 The participant views what he needs to do today.
@@ -176,9 +176,9 @@ _________________________________________________________________________
 |Preconditions| the participant should be logged in. |
 |Postconditions|the participant did not following the plan|
 |Relationships|Association:	participant|
-||Include:|
-||Extend:|
-||Generalization:|
+|Include:||
+|Extend:||
+|Generalization:||
 
 #### Normal Flow of Events:
 - The participant participates the event
