@@ -1,7 +1,7 @@
 - Meetings
-  - October 4, 2017
-  - October 11, 2017
-  - October 18, 2017
+  - [October 4, 2017](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Meeting%20%231-%20Oct%204.pdf)
+  - [October 11, 2017](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Meeting%20%232-%20Oct%2011.pdf)
+  - [October 18, 2017](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Meeting%20%233-%20Oct%2018.pdf)
 - Project
   - [Mockups](https://github.com/CMPUT301F17T04/Grow/wiki/Mockup)
     - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Storyboard.jpg)
