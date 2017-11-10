@@ -90,3 +90,18 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 ### Offline Behavior
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+
+Project 5 New User Stories
+
+#Badges
+US 07.01.01
+As a user, I want to get a golden badge when I finish my daily habit before the timer runs out. 
+
+US 07.02.01
+As a user, I want to get a silver badge when I finish my daily habit within the day but after the timer runs out.
+
+US 07.03.01
+As a user, I want to get a bronze badge when I finish my daily habit the next day.
+
+US 07.04.01
+As a user, I want to get a participation badge when I add a photo to my daily habit.
