@@ -14,6 +14,8 @@
     - [Following and Sharing](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Following-and-Sharing)
     - [Geolocation and Maps](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Geolocation-and-Maps)
     - [Offline Behavior](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Offline-Behavior)
+    - [Badges](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Badges)
+
   - [Tests](https://github.com/CMPUT301F17T04/Grow/tree/master/Grow/app/src/androidTest/java/com/grow/cmputf17team4/grow)
   - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
   - [Copyright](https://github.com/CMPUT301F17T04/Grow/wiki/Copyright)
