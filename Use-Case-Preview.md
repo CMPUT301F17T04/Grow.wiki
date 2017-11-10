@@ -109,3 +109,6 @@ As a user, I want to get a bronze badge when I finish my daily habit the next da
 
 US 07.04.01
 As a user, I want to get a participation badge when I add a photo to my daily habit.
+
+US 07.05.01
+As a user, I want to check the badges I have earned that day.
