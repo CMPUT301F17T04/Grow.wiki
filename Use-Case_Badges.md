@@ -17,8 +17,8 @@
 |User|System|
 |------|------|
 |Create a new habit||
-|Set the timer||
-||Finish the habit|
-|Update the finished habit ||
-||Earn the golden badge|
+||Set the timer|
+|Finish the habit||
+||Update the finished habit |
+|Earn the golden badge||
 ____
