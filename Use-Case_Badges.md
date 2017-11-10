@@ -112,7 +112,7 @@ ____
 |Preconditions|the user should have earned at least one badge that day|
 |Postconditions|user will see the badges they earned that day|
 |Relationships:|Association:	|
-||Include:GoldenBadge, SilverBadge, BrozenBadge, ParticipationBadge|
+||Include: GoldenBadge, SilverBadge, BrozenBadge, ParticipationBadge|
 ||Extend: User, HabitEvent|
 ||Generalization:|
 #### Normal Flow of Events:
