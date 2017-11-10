@@ -92,10 +92,10 @@ As a participant, I want to highlight habit events of mine or by participants I 
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
 
-###PROJECT 5 NEW USER STORIES
+### PROJECT 5 NEW USER STORIES
 
 
-###Badges
+### Badges
 
 
 US 07.01.01
