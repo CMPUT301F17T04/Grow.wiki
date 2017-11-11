@@ -9,9 +9,9 @@
 |Trigger|User create a new habit|
 |Preconditions|the user should have created a habit, and have the timer on.|
 |Postconditions|user will earn a golden badge.|
-|Relationships:|Association:	|
+|Relationships:|Association: User and HabitEvent	|
 ||Include:|
-||Extend: Badges extend User and HabitEvent|
+||Extend: |
 ||Generalization:|
 #### Normal Flow of Events:
 |User|System|
@@ -34,9 +34,9 @@ ____
 |Trigger|User create a new habit|
 |Preconditions|the user should have created a habit, and have the timer on.|
 |Postconditions|user will earn a silver badge.|
-|Relationships:|Association:	|
+|Relationships:|Association: User and HabitEvent	|
 ||Include:|
-||Extend: Badges extend User and HabitEvent|
+||Extend: |
 ||Generalization:|
 #### Normal Flow of Events:
 |User|System|
@@ -60,9 +60,9 @@ ____
 |Trigger|User create a new habit|
 |Preconditions|the user should have created a habit |
 |Postconditions|user will earn a bronze badge|
-|Relationships:|Association:	|
+|Relationships:|Association: User and HabitEvent	|
 ||Include:|
-||Extend: Badges extend User and HabitEvent|
+||Extend: |
 ||Generalization:|
 #### Normal Flow of Events:
 |User|System|
@@ -86,9 +86,9 @@ ____
 |Trigger|User create a new habit|
 |Preconditions|the user should have created a habit|
 |Postconditions|user will earn a golden badge.|
-|Relationships:|Association:	|
+|Relationships:|Association: User, Models, HabitEvent	|
 ||Include:|
-||Extend: Badges extend User, Models, HabitEvent|
+||Extend: |
 ||Generalization:|
 #### Normal Flow of Events:
 |User|System|
@@ -111,9 +111,9 @@ ____
 |Trigger|User wants to see their daily badges|
 |Preconditions|the user should have earned at least one badge that day|
 |Postconditions|user will see the badges they earned that day|
-|Relationships:|Association:	|
+|Relationships:|Association: User, HabitEvent	|
 ||Include: GoldenBadge, SilverBadge, BrozenBadge, ParticipationBadge|
-||Extend: User, HabitEvent|
+||Extend: |
 ||Generalization:|
 #### Normal Flow of Events:
 |User|System|
