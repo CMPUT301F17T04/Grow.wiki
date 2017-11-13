@@ -51,3 +51,6 @@ Features:
 - Build a badge mechanics to encourage user to keep his/her plan on track
   - Eg. FInished 10 tasks without missing any task will lead to a badge
   - Eg. Missing no habit event within 1/2/6/12 months
+
+**Reuse Statement**
+- There is no implementation of any third party libraries so far but Gson.
