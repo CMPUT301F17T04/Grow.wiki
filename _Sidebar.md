@@ -19,6 +19,7 @@
   - [Tests](https://github.com/CMPUT301F17T04/Grow/tree/master/Grow/app/src/androidTest/java/com/grow/cmputf17team4/grow)
   - [Release Plan](https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan)
   - [Copyright](https://github.com/CMPUT301F17T04/Grow/wiki/Copyright)
+  - [Reuse for part 4]//github.com/CMPUT301F17T04/Grow/wiki/Reuse for part 4)
 
   - [UML](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/project3cmput301.pdf)
   - [Lisence](https://github.com/CMPUT301F17T04/Grow/wiki/Lisence)
