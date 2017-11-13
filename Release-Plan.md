@@ -29,11 +29,12 @@ Features:
   - Synchronize once get online
 
 ### Half-Way Testing start Nov.8
-- Finish Use Case US01.01.01 - US01.07.01, US02.01.01 - US02.06.01, US03.01.01, US04.01.01 - US04.03.01, US07.01.01
+- Finish Use Case US01.01.01 - US01.07.01, US02.01.01 - US02.06.01, US04.01.01
 
 ### Fully Testing start Nov.18
 - US 01.08.01 - As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 - US 02.07.01 - As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+- US 03.01.01 - As a participant, I want to be uniquely identifiable.
 - US 04.02.01 - As a participant, I want to filter my habit history list to show only a particular type of habit.
 - US 04.03.01 - As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 - US 05.01.01 - As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
@@ -43,6 +44,7 @@ Features:
 - US 06.02.01 - As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 - US 06.03.01 - As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 - US 06.04.01 - As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
+- US 07.01.01 - As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
 **Backlog:**
 - Habit event:
