@@ -34,6 +34,8 @@ Features:
 ### Fully Testing start Nov.18
 - US 01.08.01 - As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 - US 02.07.01 - As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+- US 04.02.01 - As a participant, I want to filter my habit history list to show only a particular type of habit.
+- US 04.03.01 - As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 - US 05.01.01 - As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 - US 05.02.01 - As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 - US 05.03.01 - As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
