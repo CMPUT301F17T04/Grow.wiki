@@ -29,7 +29,10 @@ Features:
   - Synchronize once get online
 
 ### Half-Way Testing start Nov.8
+- Finish Use Case US01.01.01 - US01.07.01, US02.01.01 - US02.06.01, US03.01.01, US04.01.01 - US04.03.01, US07.01.01
+
 ### Fully Testing start Nov.18
+- Finish Use Case US01.08.01, US02.07.01, US05.01.01 - US05.03.01, US06.01.01 - US06.04.01
 
 **Backlog:**
 - Habit event:
