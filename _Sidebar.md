@@ -21,7 +21,7 @@
   - [Copyright](https://github.com/CMPUT301F17T04/Grow/wiki/Copyright)
   - [ReuseForPart4](https://github.com/CMPUT301F17T04/Grow/wiki/ReuseForPart4)
 
-  - [UML](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/GrowPart4.png)
+  - [UML](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Modified%20UML%20%20project4cmput301.pdf)
   - [Lisence](https://github.com/CMPUT301F17T04/Grow/wiki/Lisence)
   - [Glossary](https://github.com/CMPUT301F17T04/Grow/wiki/Glossary)
   - [Reference](https://github.com/CMPUT301F17T04/Grow/wiki/Reference)
