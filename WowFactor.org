@@ -1,2 +1,14 @@
 
 ** WOW FACTOR FOR PROJECT 5
+
+  We have planned to make badges for our user to increase their experience with our app. We have designed 4 badges.
+
++ First one we have designed is a *golden badge*. 
+
++ Second one we have designed is a *silver badge*.
+
++ Third one we have designed is a *bronze badge*.
+
++ Fourth one we have designed is a *participation badge*.
+
++ Finally, the last part we have designed a way to have our users see which badges they have earned in a daily basis.
