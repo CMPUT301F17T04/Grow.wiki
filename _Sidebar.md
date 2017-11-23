@@ -27,4 +27,4 @@
   - [Glossary](https://github.com/CMPUT301F17T04/Grow/wiki/Glossary)
   - [Reference](https://github.com/CMPUT301F17T04/Grow/wiki/Reference)
   - [JavaDoc](https://github.com/CMPUT301F17T04/Grow/tree/master/Javadoc)
-  - [Wow Factor](https://github.com/CMPUT301F17T04/Grow/wiki/WowFactor)
+  - [WOW Factor](https://github.com/CMPUT301F17T04/Grow/wiki/WOWFactor)
