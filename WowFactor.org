@@ -13,5 +13,5 @@
 
 + Finally, the last part we have designed a way to have our users see which badges they have earned in a daily basis.
   
-  You can see our mock up for this part on [[https://github.com/CMPUT301F17T04/Grow/wiki/Mockup][this link]].
+  - You can see our mock up for this part on [[https://github.com/CMPUT301F17T04/Grow/wiki/Mockup][this link]].
 
