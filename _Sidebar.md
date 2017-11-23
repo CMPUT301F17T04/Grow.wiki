@@ -6,6 +6,7 @@
 - Project
   - [Mockups](https://github.com/CMPUT301F17T04/Grow/wiki/Mockup)
     - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Storyboard.jpg)
+  - [Wow Factor](https://github.com/CMPUT301F17T04/Grow/wiki/WowFactor)
   - [Use Cases](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case-Preview)
     - [Habits](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Add-Habits)
     - [Habit Events](https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case_Habit-Event)
