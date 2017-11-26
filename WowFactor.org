@@ -1,7 +1,7 @@
 
 ** WOW FACTOR FOR PROJECT 5
 
-  We have planned to make badges for our user to increase their experience with our app. We have designed 4 badges.
+  We have planned to make badges for our user to increase their experience with our app. We have designed 4 badges. You can see the mock-ups for the badges [[https://github.com/CMPUT301F17T04/Grow/wiki/Mockup][in here.]]
 
 + First one we have designed is a *golden badge*. 
 
