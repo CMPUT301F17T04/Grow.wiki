@@ -1,4 +1,5 @@
 ![User Options](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Options.jpg)
+![Badges](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/mockupforbadges1.jpg)
 ![Creating Habit](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Creatinghabit.jpg)
 ![Habit Setting](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Habit%20Setting.jpg)
 ![Habit Event Start](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Habit%20event%20start.jpg)
