@@ -39,5 +39,6 @@
 * Usage of Google Maps API is referenced from [here](https://developers.google.com/maps/documentation/android-api/map-with-marker)
 * Locating current position is referenced from [here](https://developers.google.com/maps/documentation/android-api/current-place-tutorial)
 * Enable to use getSystemService in non-activity class is refrenced from [here](https://stackoverflow.com/questions/25829382/getsystemservice-from-non-activity-class)
+* Method to caluclate geographic distance is referenced from [here](https://en.wikipedia.org/wiki/Geographical_distance)
 
 The remaining part of code is under Apache v2.0. See LISENCE page for details.
