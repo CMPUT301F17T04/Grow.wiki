@@ -35,6 +35,8 @@
 * Usage of Elastic search is referenced from [here](http://okfnlabs.org/blog/2013/07/01/elasticsearch-query-tutorial.html)
 * Some ideas of elasticsearch query builder are also gained from [here](https://github.com/danpaz/bodybuilder)
 
-
+# Geographical Location functionality:
+* Usage of Google Maps API is referenced from [here](https://developers.google.com/maps/documentation/android-api/map-with-marker)
+* Locating current position is referenced from [here](https://developers.google.com/maps/documentation/android-api/current-place-tutorial)
 
 The remaining part of code is under Apache v2.0. See LISENCE page for details.
