@@ -1,0 +1,19 @@
+# Main Activity
+### 1st tab: shows the habit types
+![1sttab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_1.png)
+### 2nd tab: shows the habit event history
+![2ndtab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_2.png)
+### 4th tab: shows user's profile
+![3rdtab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_4.png)
+
+# Habit Type
+### Creating habit type
+![createHabitType](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/createHabitType.png)
+### Modifying habit type
+![modifyHabitType](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/modifyHabitType.png)
+
+# Habit Event
+### Creating habit event
+![createHabitEvent](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/createHabitEvent.png)
+### Modifying habit event
+![modifyHabitEvent](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/modifyHabitEvent.png)
