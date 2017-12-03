@@ -6,10 +6,16 @@
 
 # Creating Habit Type:
 * Showing the data picker is referenced from [here](https://stackoverflow.com/questions/14933330/datepicker-how-to-popup-datepicker-when-click-on-edittext)
+* UUID is referenced from [here](https://developer.android.com/reference/java/util/UUID.html)
 
 # Creating Habit Event:
 * Photo picker is referenced from [here](https://developer.android.com/guide/topics/providers/document-provider.html)
+* Photo picker is also referenced from [here](http://stackoverflow.com/questions/5309190/android-pick-images-from-gallery)
 * Camera functionality is referenced from [here](https://developer.android.com/reference/android/hardware/Camera.html)
+* UUID is referenced from [here](https://developer.android.com/reference/java/util/UUID.html)
+
+# Identifying User:
+* UUID is referenced from [here](https://developer.android.com/reference/java/util/UUID.html)
 
 
 # Main Activity:
