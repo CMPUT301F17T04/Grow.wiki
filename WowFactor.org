@@ -1,1 +1,1 @@
-When clicking profile in the toolbar, User can make friends by Selecting Find new friend. The system will recommend friends for users based on similar habit type.
+When clicking profile in the toolbar, User can make friends by selecting "Find new friend". The system will recommend friends for users based on similar habit type.
