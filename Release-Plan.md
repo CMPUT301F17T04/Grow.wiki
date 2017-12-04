@@ -43,7 +43,3 @@
 
 **WOW factor**
 - When clicking profile in the toolbar, User can make friends by system recommendation. The system will recommend friends for users based on similar habit type.
-
-**Reuse Statement**
-- There is no implementation of any third party libraries so far but Gson.
-
