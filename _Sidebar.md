@@ -4,6 +4,7 @@
   - [October 18, 2017](https://github.com/CMPUT301F17T04/Grow/blob/master/doc/Meeting%20%233-%20Oct%2018.pdf)
   - November 1, 2017
 - Project
+  - [Requirements](https://github.com/CMPUT301F17T04/Grow/wiki/Requirements)
   - [Mockups](https://github.com/CMPUT301F17T04/Grow/wiki/UI-Mock-Up)
   - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/wiki/Storyboard)
  
