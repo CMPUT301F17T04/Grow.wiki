@@ -1,45 +1,25 @@
-### Part4 complete use case
-- Habits (Main functionalities due Nov.4):
-  - Add
-  - Delete
-  - Edit
-  - View (all)
-  - View (to-do today)
-  - View statistical habits status
-- Habit Event (Main functionalities due Nov.4):
-  - Add
-  - Delete
-  - Edit
-  - Comment
-  - View (all)
-  - Add photograph
-  - Geographical location
-- Profile (Due Nov.4):
-  - Unique identifiable
-- Following & sharing (Main functionalities due Nov.4):
-  - Allow or deny following
-  - Ask for following
-  - Geolocation Map
-  - Able to see my recent habit events
-  - See the map of the recent habit events for participants following 
-  - Only see events happened within 5km of my current location
-- Offline Behavior (Main functionalities due Nov.4):
-  - add , edit, or delete a habit even while offline
-  - Synchronize once get online
+## Part4 Half-Way Prototype
+### Releasing Date - Nov 1st 2017
+- Habit Type US01.01.01 - US01.07.01 Finished on Nov 7th by Qin
+- Habit Event US02.01.01 - US02.06.01 Finished on Nov 8th by Zuofu
+- Profile US03.01.01 Finished on Nov 1st by Yuhao
+- Offline Behavior US07.01.01 Implemented on Nov 10th by Yizhou Qin
+- Camera API US02.03.01 Finished on Nov 7th by Pelin
+- Google Map API US06.01.01 - US06.04.01 Implemented on Nov 9th by Alex
+- Elastic Search Handler Implemented on Nov 8th by Yuhao Pelin
 
-### Part5 complete use case
-- US 01.08.01 - As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
-- US 02.07.01 - As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
-- US 03.01.01 - As a participant, I want to be uniquely identifiable.
-- US 04.02.01 - As a participant, I want to filter my habit history list to show only a particular type of habit.
-- US 05.01.01 - As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
-- US 05.02.01 - As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
-- US 05.03.01 - As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
-- US 06.01.01 - As a participant, I want to optionally attach my current location to a habit event.
-- US 06.02.01 - As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
-- US 06.03.01 - As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
-- US 06.04.01 - As a participant, I want to highlight habit events of mine or by participants, I am following that are within 5 km of my current location.
-- US 07.01.01 - As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
-**WOW factor**
-- When clicking profile in the toolbar, User can make friends by system recommendation. The system will recommend friends for users based on similar habit type.
+## Part5 Final Prototype
+### Releasing Date - Nov 11th 2017
+- Habit status following US01.08.01 Finished on Dec 3rd by Qin
+- Photograph storage US02.07.01 Finished on Nov 25th by Pelin
+- User unique identification US03.01.01 Finished on Nov 23th by Yuhao
+- Filter Habit History US04.02.01 - US04.03.01 Finished on Nov 23th by Qin
+- Following and Sharing US05.01.01 - US05.03.01 Finished on Dec 1st by Qin Zuofu Yizhou
+- Geolocation US06.01.01 - US06.04.01 Finished on Dec 3rd by Yizhou Yuhao
+- WOW factor Finished on Nov 27th by Qin
+  - When clicking profile in the toolbar, User can make friends by system recommendation. The system will recommend friends for users based on similar habit type.
+- Final version of UML Finished on Dec 1st by Alex Pelin
+- Documents Finished on Dec 3rd by Alex Zuofu
+- Demo video Finished on Dec 3rd by Alex Pelin
+- All code base last check on Dec 3rd by Zuofu Yizhou Qin
