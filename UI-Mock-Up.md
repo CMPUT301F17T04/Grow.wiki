@@ -12,7 +12,7 @@
 ### Creating habit type
 ![createHabitType](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/createHabitType.png)
 ### See habit Type statistics
-![createHabitType](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/wrwerwrwqrr1111111111111111111.png)
+![createHabitType](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/sfa.png)
 ### Modifying habit type
 ![modifyHabitType](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/modifyHabitType.png)
 
