@@ -9,3 +9,6 @@
 
 ## Follow user:
 ![followUser](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/follow.png)
+
+## Change userfile:
+![changeUser](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/user.png)
