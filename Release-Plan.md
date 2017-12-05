@@ -22,4 +22,5 @@
 - Final version of UML Finished on Dec 1st by Alex Pelin
 - Documents Finished on Dec 3rd by Alex Zuofu
 - Demo video Finished on Dec 3rd by Alex Pelin
+- Wiki Finished on Dec 3rd by Yuhao
 - All code base last check on Dec 3rd by Zuofu Yizhou Qin
