@@ -1,1 +1,1 @@
-Statistic of how closely user follows the plan for habit type is showed by two histograms (complete in one month and complete in a day), which is more intuitive.
+In user file, user can know the date of his or her first use app and current number of habit type and completed event.
