@@ -3,8 +3,9 @@
 ![1sttab](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/habit.png)
 ### 2nd tab: shows the habit event history
 ![2ndtab](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/event.jpg)
+![3rdtab](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/wertertew.png)
 ### 4th tab: shows user's profile
-![3rdtab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_4.png)
+![4thtab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_4.png)
 
 # Habit Type
 ### Creating habit type
