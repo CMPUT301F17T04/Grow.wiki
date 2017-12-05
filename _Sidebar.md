@@ -1,5 +1,5 @@
   - [Requirements](https://github.com/CMPUT301F17T04/Grow/wiki/Requirements)
-  - [Meetings and Progress Tracking](https://github.com/CMPUT301F17T04/Grow/wiki/Meetings)
+  - [Meetings and Tracking](https://github.com/CMPUT301F17T04/Grow/wiki/Meetings)
   - [Mockups](https://github.com/CMPUT301F17T04/Grow/wiki/UI-Mock-Up)
   - [StoryBoard](https://github.com/CMPUT301F17T04/Grow/wiki/Storyboard)
  
