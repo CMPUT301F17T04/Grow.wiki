@@ -5,4 +5,4 @@ Design and implement a simple, attractive, and easy-to-use Android application t
 https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case-Preview
 
 ### Release Planning on Specify Requirements
-https://github.com/CMPUT301F17T04/Grow/wiki/Use-Case-Preview
+https://github.com/CMPUT301F17T04/Grow/wiki/Release-Plan
