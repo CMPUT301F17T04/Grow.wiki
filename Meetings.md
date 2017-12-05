@@ -55,4 +55,32 @@
  - UML final version done - Alex Pelin
 
 ### Nov 17th - In-Person Meeting
- - Change on Macro Design 
+ - Change on Macro Design (Query Queue on Offline Behavior and UI) - Qin
+ - Merge and implement functionalities to new macro design - Yizhou Zuofu
+ - Update UML to new macro design - Alex Pelin
+ - UUID for User login on Elastic Search Service - Yuhao
+
+### Nov 27th - Online Meeting
+ - Habits and offline behavior functionalities with documents are implemented - Qin
+ - Geolocation functionalities are implemented - Yuhao Yizhou
+ - Extension unit testing on fragments and habit/events list - Zuofu
+ - Extension UML and interfaces are upgraded - Alex Pelin
+ - WOW factor on user profile is implemented - Qin
+ - Release Planning for part V demo
+   - Demo Video - Alex Pelin
+   - Following and Sharing - Zuofu Qin
+   - Geolocation for following and sharing - Yuhao Yizhou
+
+### Nov 30th - Online Meeting
+ - Address TA feedback on Part IV
+ - Track states, make sure everything for Part V is almost finished
+
+### Dec 3rd - In-Person Meeting
+ - Track states, make sure everything for Part V is finished
+   - Documents last check - Zuofu
+   - Code base last check - Qin
+   - Functionalities last check - Yizhou
+   - UML and OO Design last check - Alex
+   - Wiki and requirements specification last check - Yuhao
+   - Demo process last check - Pelin
+ - Prepare Presentation together
