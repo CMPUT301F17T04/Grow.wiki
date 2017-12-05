@@ -8,4 +8,4 @@
 ![createEvent](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/Storyboard/jpg/CreateHabitEvent.jpg)
 
 ## Modify Habit Event:
-![modifyEvent](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/Storyboard/jpg/ModifyHabitEvent.jpg)
+![modifyEvent](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/user.png)
