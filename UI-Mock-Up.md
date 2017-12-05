@@ -21,3 +21,7 @@
 ![createHabitEvent](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/createHabitEvent.png)
 ### Modifying habit event
 ![modifyHabitEvent](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/modifyHabitEvent.png)
+
+# Community
+### follow other users
+![addUser](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/111.jpg)
