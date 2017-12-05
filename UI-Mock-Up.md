@@ -1,6 +1,6 @@
 # Main Activity
 ### 1st tab: shows the habit types
-![1sttab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_1.png)
+![1sttab](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/habit.png)
 ### 2nd tab: shows the habit event history
 ![2ndtab](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/NewUI/mainActivity_2.png)
 ### 4th tab: shows user's profile
