@@ -1,1 +1,1 @@
-When clicking profile in the toolbar, User can make friends by selecting "Find new friend". The system will recommend friends for users based on similar habit type.
+Statistic of how closely user follows the plan for habit type is showed by two histograms (complete in one month and complete in a day), which is more intuitive.
