@@ -1,5 +1,5 @@
 ## Create Habit Type:
-![createHabit](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/Storyboard/jpg/CreateHabit.jpg)
+![createHabit](https://github.com/CMPUT301F17T04/Grow/blob/addphoto/doc/try1.pdf)
 
 ## Modify Habit Type:
 ![modifyHabit](https://github.com/CMPUT301F17T04/Grow/blob/storyboard/doc/Storyboard/jpg/ModifyHabitType.jpg)
