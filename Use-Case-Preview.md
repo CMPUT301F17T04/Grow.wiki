@@ -91,20 +91,3 @@ As a participant, I want to highlight habit events of mine or by participants I 
 ### Offline Behavior
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
-
-### WOW Factors
-
-US 07.01.01
-As a user, I want to get a golden badge when I finish my daily habit before the timer runs out, so that it would motivate me more to finish the habit before the timer runs out. 
-
-US 07.02.01
-As a user, I want to get a silver badge when I finish my daily habit within the day but after the timer runs out, so that I can earn an achievement for completing habits daily.
-
-US 07.03.01
-As a user, I want to get a bronze badge when I finish my daily habit the next day, so that I can earn an achievement.
-
-US 07.04.01
-As a user, I want to get a participation badge when I add a photo to my daily habit, so that I have a visual memory of that habit with a completed achievement.
-
-US 07.05.01
-As a user, I want to check the badges I have earned that day, so that I could see my achievements in the app.
