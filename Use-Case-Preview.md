@@ -92,11 +92,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
 
-### PROJECT 5 NEW USER STORIES
-
-
-### Badges
-
+### WOW Factors
 
 US 07.01.01
 As a user, I want to get a golden badge when I finish my daily habit before the timer runs out, so that it would motivate me more to finish the habit before the timer runs out. 
